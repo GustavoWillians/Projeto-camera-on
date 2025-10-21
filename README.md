@@ -1,18 +1,17 @@
-# 🧠 Image Captioner IA - Descrição em tempo real com visão computacional
+# 🧠 Image Captioner AI - Real-time description with computer vision
 
-Este projeto abre a câmera do seu computador e, utilizando inteligência artificial, gera descrições em tempo real do que vê, sobrepondo a legenda no vídeo.
+This project opens your computer's camera and, using artificial intelligence, generates real-time security of what you see, overlaying the caption on the video.
 
-## 🚀 Funcionalidades
+## 🚀 Features
 
-- Visualização em tempo real da câmera.
-- IA descrevendo automaticamente o que vê.
-- Legenda atualizada a cada X segundos.
+- Real-time camera view.
+- AI automatically describes what it sees.
+- Captions updated every X seconds.
 
-## 🧠 Tecnologias
+## 🧠 Technologies
 
 - opencv-python
 - pillow
 - torch
 - transformers
-- deep_translator
-
+- deep translator
