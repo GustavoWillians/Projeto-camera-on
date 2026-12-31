@@ -1,6 +1,6 @@
 # 🧠 Image Captioner AI - Real-time description with computer vision
 
-This project opens your computer's camera and, using artificial intelligence, generates real-time security of what you see, overlaying the caption on the video.
+This project opens your computer's camera and, using artificial intelligence, generates real-time descriptions of what the camera sees, overlaying the caption on the video.
 
 ## 🚀 Features
 
